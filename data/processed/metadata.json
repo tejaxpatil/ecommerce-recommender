@@ -1,0 +1,32 @@
+{
+    "dataset": "Amazon Reviews 2023 - Video Games 5-Core",
+    "n_users": 91562,
+    "n_items": 22976,
+    "n_interactions": 736827,
+    "matrix_density": 0.0003502481407638972,
+    "matrix_sparsity": 0.9996497518592361,
+    "rating_min": 1.0,
+    "rating_max": 5.0,
+    "cold_start_statistics": [
+        {
+            "split": "validation",
+            "interactions": 34510,
+            "known_user_interactions": 28106,
+            "unseen_user_interactions": 6404,
+            "known_item_interactions": 24895,
+            "unseen_item_interactions": 9615,
+            "both_unknown_interactions": 1618,
+            "warm_start_interactions": 20109
+        },
+        {
+            "split": "test",
+            "interactions": 43249,
+            "known_user_interactions": 25513,
+            "unseen_user_interactions": 17736,
+            "known_item_interactions": 17091,
+            "unseen_item_interactions": 26158,
+            "both_unknown_interactions": 11980,
+            "warm_start_interactions": 11335
+        }
+    ]
+}

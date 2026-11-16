@@ -1,0 +1,11 @@
+{
+    "similarity": "adjusted_cosine",
+    "n_users": 91562,
+    "n_items": 22976,
+    "training_interactions": 736827,
+    "n_neighbors": 50,
+    "min_common_users": 2,
+    "block_size": 64,
+    "stored_similarities": 389970,
+    "training_time_seconds": 23.83
+}

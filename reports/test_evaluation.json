@@ -1,0 +1,43 @@
+{
+    "split": "test",
+    "relevance_threshold": 4.0,
+    "k": 10,
+    "total_interactions": 43249,
+    "warm_start_interactions": 11335,
+    "relevant_warm_start_interactions": 8506,
+    "evaluated_users": 5316,
+    "n_neighbors": 50,
+    "results": [
+        {
+            "method": "Popularity",
+            "precision_at_10": 0.0017494356659142213,
+            "recall_at_10": 0.00964703256522072,
+            "f1_at_10": 0.002727144552541101,
+            "ndcg_at_10": 0.005449980341114901,
+            "user_recommendation_coverage": 1.0,
+            "catalog_coverage": 0.0007834261838440111,
+            "evaluation_time_seconds": 0.58
+        },
+        {
+            "method": "Cosine",
+            "precision_at_10": 0.0019939804364183596,
+            "recall_at_10": 0.010416704067115697,
+            "f1_at_10": 0.0030872654545490144,
+            "ndcg_at_10": 0.006117454168521196,
+            "user_recommendation_coverage": 0.9857035364936042,
+            "catalog_coverage": 0.4689676183844011,
+            "evaluation_time_seconds": 3.9
+        },
+        {
+            "method": "Adjusted Cosine",
+            "precision_at_10": 0.0009593679458239279,
+            "recall_at_10": 0.0047495086010887365,
+            "f1_at_10": 0.001494370792724022,
+            "ndcg_at_10": 0.0026997580605743186,
+            "user_recommendation_coverage": 0.9851392024078255,
+            "catalog_coverage": 0.4742775069637883,
+            "evaluation_time_seconds": 4.11
+        }
+    ],
+    "regularization": 1.0
+}
